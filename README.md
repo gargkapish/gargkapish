@@ -6,6 +6,8 @@ I solve LeetCode problems most days. Every accepted solution gets pushed to [DSA
 
 I'm looking for a summer 2027 internship, in India or remote. You can reach me at kapishgarg2006@gmail.com.
 
+Website : https://kapishgarg.vercel.app
+
 ### What I'm building
 
 Four projects through DevClub's DoomsDay program, Oct 2026 to Jan 2027:
