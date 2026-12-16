@@ -2,7 +2,7 @@
 
 Second-year B.Tech CSE (Data Science) student at Rishihood University (2025–29). Right now I'm mostly learning backend and DevOps.
 
-I practise DSA on LeetCode and Codeforces. Some of my solutions are in [DSA-Problems](https://github.com/gargkapish/DSA-Problems); an archiving script is in progress.
+I practise DSA on LeetCode and Codeforces. Some of my solutions are in [DSA-Problems](https://github.com/gargkapish/DSA-Problems), synced by the AlgoLedger tool.
 
 I'm looking for a summer 2027 internship, in India or remote. You can reach me at kapishgarg2006@gmail.com.
 
